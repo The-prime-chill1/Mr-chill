@@ -77,6 +77,31 @@ export const slugify = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-'
 
 const portfolioProjects = [
   {
+    title: 'CHIL Investment Ltd',
+    link: 'https://chil-investment-ltd.vercel.app/',
+    preview: '/project-previews/chil-investment-ltd.webp',
+    description: 'Real estate investment website showcasing properties and investment opportunities across Lagos, Ogun, and Oyo.',
+    category: 'Corporate & Business Websites', industry: 'Real estate', status: 'Live project',
+    services: ['Corporate website', 'Property showcase', 'Responsive development'], tech: ['Vercel'],
+    attribution: 'Alh. Dr. Lam Ta Ololade, the Alakufo of Akufo, owns CHIL Investment Ltd. Lamidi Abdulhameed Olawale serves as its General Manager.',
+  },
+  {
+    title: 'CHILL GADGETS',
+    link: 'https://gadgets-chilltechltd.vercel.app/',
+    preview: '/project-previews/chill-gadgets.webp',
+    description: 'Nigerian electronics storefront for new and UK-used smartphones, laptops, and accessories, with delivery options and WhatsApp support.',
+    category: 'E-commerce & Retail', industry: 'Consumer electronics', status: 'Live project',
+    services: ['E-commerce website', 'Product catalogue', 'Responsive development'], tech: ['Vercel'],
+  },
+  {
+    title: 'ArtMind AI Portal',
+    link: 'https://artmind-lyart.vercel.app/',
+    preview: '/project-previews/artmind-ai-portal.webp',
+    description: 'An AI-assisted painting gallery for discovering artworks, exploring styles, and getting personalized recommendations and help from an art assistant.',
+    category: 'Entertainment & Digital Experiences', industry: 'Art & creative technology', status: 'Live project',
+    services: ['Digital gallery', 'Search & discovery', 'AI assistant integration'], tech: ['Vercel'],
+  },
+  {
     title: 'Olorunayo Global Ventures Ltd',
     link: 'https://olorunayo-global-ventures-ltd-ten.vercel.app/',
     preview: '/project-previews/olorunayo-global.png',

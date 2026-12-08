@@ -245,8 +245,8 @@ export const projects = [
 export const testimonials = [
   {
     quote: "Working with Abdulhameed as our General Manager has been phenomenal. The digital platform and automated investment tools he engineered for CHIL Investment exceeded all our expectations.",
-    name: "Alh. Lamidi T.A. Ololade",
-    role: "Founder, CHIL Investment Ltd (Chairman: T.A. Olatunde)",
+    name: "Alh. Dr. Lam Ta Ololade",
+    role: "Owner & Founder, CHIL Investment Ltd · Alakufo of Akufo",
     project: "Real Estate Investment Portal",
     rating: 5,
   },

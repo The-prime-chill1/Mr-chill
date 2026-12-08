@@ -118,7 +118,7 @@ export function HomePage() {
 
       <section className="project-showcase-section section-pad">
         <SectionHeading eyebrow="Selected projects" title="See the real landing pages we have built." text="Each visual below is a live preview of the actual client website—not a generic mockup." action={<Link className="section-link" to="/projects">All company projects <FiArrowRight /></Link>} />
-        <ProjectGrid titles={['Al-Irshaad Islamic Institute', 'BudgetBasics', 'R&G Collections']} />
+        <ProjectGrid titles={['CHILL GADGETS', 'CHIL Investment Ltd', 'Al-Irshaad Islamic Institute', 'BudgetBasics', 'R&G Collections']} />
       </section>
 
       <section className="solutions-preview section-pad">
@@ -183,7 +183,22 @@ export function ProjectDetailPage() {
   const project = companyProjects.find((item) => item.slug === slug);
   usePageMeta(project ? `${project.title} Case Study` : 'Project Not Found', project ? project.description : 'The requested CHILL TECH LTD project could not be found.', `/projects/${slug}`);
   if (!project) return <PageShell><section className="not-found section-pad"><span>404</span><h1>Project not found.</h1><Link className="button button-primary" to="/projects"><FiArrowLeft /> Back to projects</Link></section></PageShell>;
-  return <PageShell><section className="case-hero section-pad"><Link className="back-link" to="/projects"><FiArrowLeft /> All projects</Link><span className="eyebrow eyebrow-light">{project.sector} · Case study</span><h1>{project.title}</h1><p>{project.description}</p><a className="button button-primary" href={project.link} target="_blank" rel="noreferrer">Visit Live Website <FiExternalLink /></a></section><section className="case-visual section-pad"><ProjectVisual project={project} /></section><section className="case-content section-pad"><article><span>01 · Challenge</span><h2>The business need</h2><p>{project.challenge}</p></article><article><span>02 · Solution</span><h2>What CHILL TECH delivered</h2><p>{project.solution}</p></article><article><span>03 · Outcome</span><h2>A stronger digital foundation</h2><p>{project.outcome}</p></article></section><section className="case-tech section-pad"><span>Technology used</span><div>{project.tech.map((item) => <strong key={item}>{item}</strong>)}</div></section><CTASection /></PageShell>;
+  return (
+    <PageShell>
+      <section className="case-hero section-pad">
+        <Link className="back-link" to="/projects"><FiArrowLeft /> All projects</Link>
+        <span className="eyebrow eyebrow-light">{project.sector} · Case study</span>
+        <h1>{project.title}</h1>
+        <p>{project.description}</p>
+        {project.attribution && <p className="project-attribution">{project.attribution}</p>}
+        <a className="button button-primary" href={project.link} target="_blank" rel="noreferrer">Visit Live Website <FiExternalLink /></a>
+      </section>
+      <section className="case-visual section-pad"><ProjectVisual project={project} /></section>
+      <section className="case-content section-pad"><article><span>01 · Challenge</span><h2>The business need</h2><p>{project.challenge}</p></article><article><span>02 · Solution</span><h2>What CHILL TECH delivered</h2><p>{project.solution}</p></article><article><span>03 · Outcome</span><h2>A stronger digital foundation</h2><p>{project.outcome}</p></article></section>
+      <section className="case-tech section-pad"><span>Technology used</span><div>{project.tech.map((item) => <strong key={item}>{item}</strong>)}</div></section>
+      <CTASection />
+    </PageShell>
+  );
 }
 
 export function SolutionsPage() {
