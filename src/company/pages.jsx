@@ -42,8 +42,8 @@ function ProjectVisual({ project }) {
   const screenshot = `https://api.microlink.io/?url=${encodeURIComponent(project.link)}&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&quality=80&viewport.width=1400&viewport.height=900`;
   const previewSource = project.preview || screenshot;
   return (
-    <div className="project-visual">
-      <span className="live-preview-badge">Live website preview</span>
+    <div className={project.fullPreview ? 'project-visual project-visual-full' : 'project-visual'}>
+      <span className="live-preview-badge">{project.fullPreview ? 'Landing page screenshot' : 'Live website preview'}</span>
       <div className={`project-visual-fallback ${loaded ? 'hidden' : ''}`}><FiLayers /><strong>{project.title}</strong></div>
       {!failed && <img src={previewSource} alt={`${project.title} actual landing page preview`} loading="lazy" decoding="async" onLoad={() => setLoaded(true)} onError={() => setFailed(true)} />}
       {project.video && <a className="project-video-badge" href={project.video} target="_blank" rel="noreferrer">Watch project video <FiExternalLink /></a>}

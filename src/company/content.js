@@ -128,7 +128,8 @@ const portfolioProjects = [
   {
     title: "Tovia's Luxe Hairs",
     link: 'https://tovia-s-luxe-hair.vercel.app/',
-    preview: '/project-previews/tovias-luxe-hair.png',
+    preview: '/project-previews/tovias-luxe-hair-landing.webp',
+    fullPreview: true,
     description: 'Premium raw and virgin human hair storefront designed around confident product discovery, polished brand storytelling, and a responsive shopping experience.',
     category: 'E-commerce & Retail', industry: 'Beauty & hair retail', status: 'Live client project',
     services: ['E-commerce experience', 'Product catalogue', 'Responsive development'], tech: ['React', 'Vite', 'CSS', 'Vercel'],
