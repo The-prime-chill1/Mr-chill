@@ -118,7 +118,7 @@ export function HomePage() {
 
       <section className="project-showcase-section section-pad">
         <SectionHeading eyebrow="Selected projects" title="See the real landing pages we have built." text="Each visual below is a live preview of the actual client website—not a generic mockup." action={<Link className="section-link" to="/projects">All company projects <FiArrowRight /></Link>} />
-        <ProjectGrid titles={['CHILL GADGETS', 'CHIL Investment Ltd', 'Al-Irshaad Islamic Institute', 'BudgetBasics', 'R&G Collections']} />
+        <ProjectGrid titles={['Al-Irshaad Islamic Institute', 'CHILL GADGETS', "Tovia's Luxe Hairs"]} />
       </section>
 
       <section className="solutions-preview section-pad">
